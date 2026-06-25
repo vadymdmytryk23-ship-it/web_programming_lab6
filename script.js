@@ -77,7 +77,7 @@ function onCellClick(event) {
 }
 
 function toggle(r, c) {
-  if (r < 0  r >= 5  c < 0 || c >= 5) return;
+  if (r < 0 || r >= 5 || c < 0 || c >= 5) return;
   currentGrid[r][c] = currentGrid[r][c] === 1 ? 0 : 1;
 }
 
